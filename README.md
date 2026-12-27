@@ -18,8 +18,8 @@ O projeto é composto por diversos mapas em HTML:
 
 - `index.html`: Página inicial (dashboard principal)
 - `mapa_categorias_porto.html`: Mapa de categorização urbana
-- `mapa_choropleth_bupu.html`: Mapa choropleth de BUPU
-- `mapa_choropleth_populacao.html`: Mapa choropleth de população
+- `mapa_choropleth_bupu.html`: Exercício de mapa por cores (paleta BuPu), com dados e limites fictícios
+- `mapa_choropleth_populacao.html`: Exercício de mapa de população, com dados e limites fictícios
 
 ---
 
@@ -28,8 +28,17 @@ O projeto é composto por diversos mapas em HTML:
 - HTML5
 - CSS3
 - JavaScript
+- Python, com Folium e GeoPandas, para gerar os mapas
 - [Leaflet.js](https://leafletjs.com/) para renderização de mapas interativos
 - GitHub Pages para publicação
+
+---
+
+## Fontes dos dados da página inicial
+
+- População por distrito: INE, Censos 2021
+- Limites dos distritos: arquivo `georef-portugal-distrito.geojson`
+- Mapa de fundo: OpenStreetMap
 
 ---
 
