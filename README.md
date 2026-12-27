@@ -18,8 +18,8 @@ O projeto é composto por diversos mapas em HTML:
 
 - `index.html`: Página inicial (dashboard principal)
 - `mapa_categorias_porto.html`: Mapa de categorização urbana
-- `mapa_choropleth_bupu.html`: Exercício de mapa por cores (paleta BuPu), com dados e limites fictícios
-- `mapa_choropleth_populacao.html`: Exercício de mapa de população, com dados e limites fictícios
+- `mapa_choropleth_bupu.html`: População por distrito, em outra paleta de cores
+- `mapa_choropleth_populacao.html`: População por distrito em todo o país
 
 ---
 
@@ -34,7 +34,7 @@ O projeto é composto por diversos mapas em HTML:
 
 ---
 
-## Fontes dos dados da página inicial
+## Fontes dos dados
 
 - População por distrito: INE, Censos 2021
 - Limites dos distritos: arquivo `georef-portugal-distrito.geojson`
